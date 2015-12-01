@@ -15,14 +15,12 @@ Find channels which are missing their database:
 # Groups
 Create a new top-level channel group called "Networks":
 ```SQL
-    use W_ROOT;
-    INSERT INTO groupnodes (parent, name, open) VALUES (0, 'Networks', 1);
+    INSERT INTO W_ROOT.groupnodes (parent, name, open) VALUES (0, 'Networks', 1);
 ```
 <P>
 Create a new subgroup of Networks called "Augustine":
 ```SQL
-    use W_ROOT;
-    INSERT INTO groupnodes (parent, name, open) SELECT nid, 'Augustine', 0 from groupnodes WHERE name = 'Networks';
+    INSERT INTO W_ROOT.groupnodes (parent, name, open) SELECT nid, 'Augustine', 0 from groupnodes WHERE name = 'Networks';
 ```
 <P>
 Add all broadband seismic channels at AU22 to the Augustine group:
