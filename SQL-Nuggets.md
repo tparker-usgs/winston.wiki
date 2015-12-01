@@ -1,4 +1,4 @@
-Some SQL queries that may come in handy.
+Some SQL queries that may come in handy. The queries below assume `winston.prefix=W`
 
 # Maintenance
 
