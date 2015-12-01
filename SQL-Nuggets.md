@@ -3,8 +3,9 @@ Some SQL queries that may come in handy.
 # Maintenance
 
 Give the winston user database access:
-
+```SQL
     GRANT ALL ON \`W\\_%\`.* to winstonuser@'localhost' identified by 'winstonpass';
+```
 <P>
 Find channels which are missing their database:
 
