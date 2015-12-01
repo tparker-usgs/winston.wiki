@@ -3,7 +3,7 @@ Some SQL queries that may come in handy.
 # Maintenance
 
 Give the winston user database access: <br>
-`GRANT ALL ON \`W\\_%\`.* to winstonuser@'localhost' identified by 'winstonpass';`
+    GRANT ALL ON \`W\\_%\`.* to winstonuser@'localhost' identified by 'winstonpass';
 <P>
 Find channels which are missing their database:
 SELECT code FROM W_ROOT.channels WHERE CONCAT('W_', code) NOT IN (SELECT schema_name FROM information_schema.schemata);
