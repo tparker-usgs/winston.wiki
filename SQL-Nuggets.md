@@ -9,9 +9,7 @@ Find channels which are missing their database:
 SELECT code FROM W_ROOT.channels WHERE CONCAT('W_', code) NOT IN (SELECT schema_name FROM information_schema.schemata);
 
 
-+--------+
-| Groups |
-+--------+
+# Groups
 Create a new top-level channel group called "Networks":
 `use W_ROOT;`
 `INSERT INTO groupnodes (parent, name, open) VALUES (0, 'Networks', 1);`
