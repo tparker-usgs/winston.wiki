@@ -3,14 +3,17 @@ Some SQL queries that may come in handy.
 # Maintenance
 
 Give the winston user database access:
+
     GRANT ALL ON \`W\\_%\`.* to winstonuser@'localhost' identified by 'winstonpass';
 <P>
 Find channels which are missing their database:
+
     SELECT code FROM W_ROOT.channels WHERE CONCAT('W_', code) NOT IN (SELECT schema_name FROM information_schema.schemata);
 
 
 # Groups
 Create a new top-level channel group called "Networks":
+
     use W_ROOT;
     INSERT INTO groupnodes (parent, name, open) VALUES (0, 'Networks', 1);
 <P>
