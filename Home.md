@@ -1,1 +1,1 @@
-[SQL Nuggets](sqlnuggets)
+[SQL Nuggets](SQL Nuggets)
