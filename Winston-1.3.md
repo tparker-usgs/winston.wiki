@@ -15,6 +15,6 @@
 - Legacy networking code leaks handlers causing server to become unresponsive.
 - Current code ties a single database connection to a single handler, causing its database connection to be unavailable until data has been returned to the client.
 
-### Implement DB connection pooling
+### Implement DB connection pooling [Issue #17](https://github.com/usgs/winston/issues/17)
 
 ## ImportEW
