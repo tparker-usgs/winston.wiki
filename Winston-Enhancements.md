@@ -22,6 +22,6 @@
 # ImportEW
 ### Filter waveforms before calculating heli table 
 
-[Issue #20](https://githib.com/usgs/winston/issues/20)
+[Issue #20](https://github.com/usgs/winston/issues/20)
 
 Intent is to allow broadband and short period helicorders to appear similar.
