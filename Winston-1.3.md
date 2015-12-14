@@ -2,7 +2,7 @@
 
 ## Global
 
-### Use single application for all features
+### Replace individual scripts with single execution interface
 
 ```sh
 % java -jar winston.jar WWS wws.config
@@ -12,7 +12,8 @@
 ## WWS
 ### Replace legacy networking code
 
-Legacy networking code
+- Legacy networking code leaks handlers causing server to become unresponsive.
+- Current code ties a single database connection to a single handler, causing its database connection to be unavailable until data has been returned to the client.
 
 ### Implement DB connection pooling
 
