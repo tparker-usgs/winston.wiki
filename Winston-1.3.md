@@ -18,3 +18,4 @@
 ### Implement DB connection pooling [Issue #17](https://github.com/usgs/winston/issues/17)
 
 ## ImportEW
+### Filter waveforms before calculating heli table [Issue #20](https://githib.com/usgs/winston/issues/20)
