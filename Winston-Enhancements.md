@@ -7,7 +7,18 @@
 % java -jar winston.jar ImportEW
 ```
 
-# WWS
+### Implement internal console?
+```sh
+% java -jar winston.jar console
+```
+
+### Implement super daemon?
+```sh
+% java -jar winston.jar start
+% java -jar winston.jar stop
+% java -jar winston.jar reconfigure
+```
+
 ### Replace legacy networking code 
 
 [Issue #16](https://github.com/usgs/winston/issues/16)
