@@ -4,7 +4,7 @@ Some SQL queries that may come in handy. The queries below assume `winston.prefi
 
 Give the winston user database access:
 ```SQL
-    GRANT ALL ON \`W\\_%\`.* to winstonuser@'localhost' identified by 'winstonpass';
+    GRANT ALL ON `W\_%`.* to winstonuser@'localhost' identified by 'winstonpass';
 ```
 <P>
 Find channels which are missing their database:
