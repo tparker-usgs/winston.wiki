@@ -1,5 +1,3 @@
-# WWS Redesign
-
 ## Motivation
 * WWS leaked CommandHandlers causing the number of available handlers to decline until none were available to service requests. This resulted in WWS accepting connections, but being unable to fulfill requests.
 * Clients on poor network connections held database resources longer than needed, preventing those resources from filling queries for other clients.
