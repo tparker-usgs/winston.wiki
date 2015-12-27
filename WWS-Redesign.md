@@ -7,7 +7,7 @@
 
 ## Externally visible changes
 * -i and --no-intput flags are no longer supported. WWS will now auto-detect the presence of a console and do the right thing.
-* A skeleton of Markdown-based documentation is in place. Documentation can be browsed in the source repository or through WWS.
+* A skeleton of Markdown-based documentation is in place. Documentation can be [browsed in the source](https://github.com/usgs/winston/blob/master/src/main/resources/docs/WWS.md) repository or through WWS.
 
 ## Internal changes
 * Home-grown network code has been replaced with Netty.
