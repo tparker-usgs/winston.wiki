@@ -1,5 +1,5 @@
 ## Motivation
-* WWS occasionally leaks CommandHandlers. Each concurrent request requires a dedicated handler. When handlers leak out of the pool, fewer concurent requests can be executed. When the pool is completely exhausted, no requests can be fulfilled. This problem has been seen on multiple systems and primary failure mode of the pubavo1 wave server.
+* WWS occasionally leaks CommandHandlers. Every concurrent request requires a dedicated handler, thus each lost handler reduces the number of concurrent requests that can be fulfilled. WWS stops fulfilling client requests when the pool is completely exhausted. This problem has been seen on multiple systems and primary failure mode of the pubavo1 wave server. Some leaks have been plugged, but more remain and have proven elusive.
 * Clients communicating over poor network connections hold database resources longer than needed, preventing those resources from filling queries for other clients.
 * Bugfixes and new features have been added over the course of many years, exposing architectural trade-offs that no longer suit current usage.
 * Limited HTTP support requires that all data be retrieved from the database before results can be returned to the client. This imposes a varying and unpredictable limit on the size of data requests that can be filled. 
