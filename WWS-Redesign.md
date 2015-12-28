@@ -13,3 +13,4 @@
 * Home-grown network code has been replaced with Netty.
 * Full HTTP support provided by Netty allows data to be returned to clients in chunks. This will allow support of arbitrary length data requests over HTTP to be added via FDSNWS.
 * Commands no longer retain a database connection while sending data to a client. Database connections are pulled from a pool when database interaction is needed and returned as soon as the required queries have completed. This improves utilization of database resources, a common bottle neck for Winston installations.
+* New classes are smaller and less complex. Specifics to be added once coding is complete. New packages have significantly reduced NCSS and CCN. 
